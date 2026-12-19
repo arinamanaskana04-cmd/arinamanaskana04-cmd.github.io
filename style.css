@@ -1,0 +1,171 @@
+
+/* RESET CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/* WARNA DAN TAMPILAN DASAR */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F1F8F3;
+    color: #26382C;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background-color: #2E7D32;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+/* NAVIGASI */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #C8E6C9;
+}
+
+/* GARIS PEMBATAS */
+hr {
+    border: none;
+    height: 2px;
+    background-color: #C8E6C9;
+}
+
+/* SEMUA SECTION */
+section {
+    padding: 50px 20px;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+section h2 {
+    color: #2E7D32;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+/* PROFIL */
+#profil {
+    padding-top: 60px;
+}
+
+#profil img {
+    border-radius: 50%;
+    border: 5px solid #81C784;
+    margin: 15px 0;
+}
+
+#profil h3 {
+    color: #1B5E20;
+    font-size: 22px;
+}
+
+/* TENTANG SAYA */
+#tentang p {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    text-align: justify;
+}
+
+/* KARYA */
+#karya h3 {
+    color: #388E3C;
+    margin-top: 20px;
+}
+
+#karya p {
+    background-color: white;
+    padding: 15px;
+    margin: 10px auto;
+    border-radius: 8px;
+    max-width: 600px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* SKILLS */
+#skills ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+#skills li {
+    background-color: #A5D6A7;
+    color: #1B5E20;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+#skills li:hover {
+    background-color: #2E7D32;
+    color: white;
+}
+
+/* KONTAK */
+#kontak p {
+    background-color: white;
+    padding: 12px;
+    margin: 10px auto;
+    max-width: 500px;
+    border-left: 5px solid #43A047;
+    border-radius: 5px;
+    text-align: left;
+}
+
+/* FOOTER */
+footer {
+    background-color: #1B5E20;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* RESPONSIVE MOBILE */
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    section {
+        padding: 35px 15px;
+    }
+
+    section h2 {
+        font-size: 22px;
+    }
+
+    #skills ul {
+        gap: 8px;
+    }
+
+}
